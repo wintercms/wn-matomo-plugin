@@ -1,3 +1,4 @@
 0.1.0: "First version of Winter.Matomo"
 1.0.0: "Add native Winter CMS Dashboard Report Widgets that integrate directly with Matomo's reporting API"
 1.0.1: "Added installation instructions to the README"
+1.0.2: "Allow composer/installers ^2.4, which fixes the GHSA-cq4x-wmwc-7frq path traversal advisory that makes Composer block the 1.x versions."
